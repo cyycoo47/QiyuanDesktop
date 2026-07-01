@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose 应用基础主题：使用 DeviceDefault 保证在所有 Android 版本（含车机 AAOS）可用 -->
+    <style name="Theme.QiyuanDesktop" parent="android:Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/qy_background</item>
+        <item name="android:statusBarColor">@color/qy_status_bar</item>
+        <item name="android:navigationBarColor">@color/qy_nav_bar</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorPrimary">@color/qy_primary</item>
+        <item name="android:colorAccent">@color/qy_accent</item>
+        <item name="android:textColorPrimary">@color/qy_text_primary</item>
+        <item name="android:textColorSecondary">@color/qy_text_secondary</item>
+    </style>
+</resources>
